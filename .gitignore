@@ -1,0 +1,9 @@
+# .gitignore
+logs/
+*.log
+.env
+__pycache__/
+*.csv
+docker/
+airflow/logs/
+airflow/tmp/
